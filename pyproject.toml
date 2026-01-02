@@ -1,0 +1,18 @@
+[project]
+name = "anchorbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=1.56.0",
+    "pgvector>=0.4.2",
+    "pillow>=12.0.0",
+    "psycopg>=3.3.2",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+    "sentence-transformers>=5.2.0",
+    "sqlalchemy>=2.0.45",
+    "torch>=2.9.1",
+]
